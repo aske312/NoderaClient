@@ -13,7 +13,7 @@ import httpx
 from nodera import __version__
 from nodera.models import ClientError
 
-REPOSITORY = "aske312/NoderaClient"
+REPOSITORY = "aske312/nodera-client-pc"
 API_URL = f"https://api.github.com/repos/{REPOSITORY}/releases/latest"
 MAX_INSTALLER = 512 * 1024 * 1024
 INSTALLER_NAME = "Nodera-Setup.exe"
